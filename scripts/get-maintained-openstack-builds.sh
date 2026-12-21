@@ -10,7 +10,7 @@ done
 
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 PARSER="$SCRIPT_DIR/parse-openstack-release-metadata.rb"
-STATUS_URL=${OPENSTACK_RELEASE_STATUS_URL:-https://raw.githubusercontent.com/openstack/releases/master/data/series_status.yaml}
+STATUS_URL=${OPENSTACK_RELEASE_STATUS_URL:-https://raw.githubusercontent.com/openstack/releases/master/openstack_releases/data/series_status.yaml}
 DELIVERABLES_BASE_URL=${OPENSTACK_DELIVERABLES_BASE_URL:-https://raw.githubusercontent.com/openstack/releases/master/deliverables}
 CURL_PROTOCOLS='=https'
 if [ "${OPENSTACK_RELEASE_ALLOW_FILE_URLS:-false}" = true ]; then
